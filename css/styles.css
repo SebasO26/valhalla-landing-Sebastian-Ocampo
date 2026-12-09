@@ -229,3 +229,33 @@ img {
     color: var(--color-on-accent);
     text-decoration: none;
 }
+
+/* ========== 9. SERVICIOS ========== */
+.services-intro,
+.feature-list {
+    max-width: 25rem;
+}
+
+.feature-list {
+    padding: 0;
+    list-style: none;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.feature-icon {
+    display: flex;
+    padding: 1rem;
+    border-radius: 50%;
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+}
+
+.feature-title {
+    margin-bottom: 0;
+    font-size: 1.17rem;
+}
